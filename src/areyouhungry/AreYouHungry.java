@@ -15,7 +15,7 @@ public class AreYouHungry {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        //Done 3/9 MODIFIED 4/9
+        //Done 3/9 MODIFIED 4/9 Spt
         Scanner hunger = new Scanner(System.in);
         
         System.out.println("Hi there, what is your name?");
