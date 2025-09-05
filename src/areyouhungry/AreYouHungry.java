@@ -9,7 +9,7 @@ import java.util.Scanner;
  * @author RC_Student_lab
  */
 public class AreYouHungry {
-
+//Ice task
     /**
      * @param args the command line arguments
      */
