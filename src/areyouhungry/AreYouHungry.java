@@ -40,15 +40,14 @@ public class AreYouHungry {
             while (!hungry.equals("yes") && !hungry.equals("no")){
             System.out.println("Please select either Yes or No");
             System.out.println(name + " Are you still hungry  " + favMeal );
-            hungry = hunger.nextLine().toLowerCase();
+            hungry = hunger.nextLine().toLowerCase(); 
+            }
         
         
            
-        //normal case favMeal = hunger.nextLine(); but this will give us issues if the user replies w a capital letter 
+       //normal case favMeal = hunger.nextLine(); but this will give us issues if the user replies w a capital letter 
        //String hungry2 = hungry.toLowerCase();
-              
-        
-            }
-   System.out.println("you can go about the rest of your day");
+           
+   System.out.println("you can go about the rest of your day!");
    hunger.close();
 }}
